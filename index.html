@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECURE_GATEWAY // PAYSTACK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="matrixCanvas"></canvas>
+    
+    <div class="scanlines"></div>
+
+    <main class="container">
+        <div class="payment-card">
+            <header>
+                <h2>> TERMINAL_PAYMENT</h2>
+                <p class="status">SYSTEM: ONLINE</p>
+            </header>
+
+            <form id="paymentForm">
+                <div class="input-group">
+                    <label for="email-address">USER_EMAIL</label>
+                    <input type="email" id="email-address" required placeholder="name@domain.com">
+                </div>
+
+                <div class="input-group">
+                    <label for="amount">AMOUNT (KES)</label>
+                    <input type="number" id="amount" required min="1" placeholder="0.00">
+                </div>
+
+                <button type="submit" id="payBtn">EXECUTE_PAYMENT</button>
+            </form>
+            
+            <div id="message-log"></div>
+        </div>
+    </main>
+
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
